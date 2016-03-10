@@ -12,7 +12,13 @@ Juan José Bernal Rodríguez
 Table of contents
 --
 
-* [Disclaimer](#Disclaimer)
+* [Disclaimer](#disclaimer)
+* [Overview](#overview)
+* [Main Features](#main-features)
+* [General flowchart](#general-flowchart)
+* [User interface](#user-interface)
+* [Other features](#other-features)
+* [Plugin system](#plugin-system)
 
 Disclaimer
 --
@@ -55,7 +61,8 @@ Tom is a professional animator. Sort of. Maybe. If you *do* consider Fl*sh users
 
 He usually uses more powerful and bigger software for his animation work, but sees in **Sprite Hut** a nice little tool to import his artwork and export sprite sheets when he has some pending comission work for video games.
 
-## Features
+Main Features
+--
 
 ### Done
 * Pixel grid
